@@ -21,5 +21,6 @@ document.addEventListener('hide.bs.dropdown', function (e) {
 });
 </script>
 <script src="<?= $basePath ?>/assets/js/app.js"></script>
+<script src="<?= $basePath ?>/assets/js/visuals.js"></script>
 </body>
 </html>

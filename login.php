@@ -45,6 +45,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="assets/css/style.css?v=1.1.2">
+    <!-- Immersive UI Stack -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <style>
         :root {
             --primary: #2563eb;
@@ -258,7 +263,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </style>
 </head>
 <body>
-    <div class="split-left">
+    <div id="three-bg" style="z-index: 0; opacity: 0.6;"></div>
+
+    <div class="split-left" style="background: transparent;">
         <div class="hero-content">
             <div class="hero-logo">
                 <i class="bi bi-graph-up-arrow"></i>
@@ -313,5 +320,35 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
         </div>
     </div>
+    <script src="assets/js/visuals.js"></script>
+    <script>
+        // Specific Login Animations
+        document.addEventListener('DOMContentLoaded', function() {
+            gsap.from('.hero-content > *', {
+                duration: 1.2,
+                y: 50,
+                opacity: 0,
+                stagger: 0.2,
+                ease: "expo.out"
+            });
+            
+            gsap.from('.split-right', {
+                duration: 1,
+                x: 100,
+                opacity: 0,
+                ease: "power3.out",
+                delay: 0.5
+            });
+            
+            gsap.from('.form-container > *', {
+                duration: 0.8,
+                y: 20,
+                opacity: 0,
+                stagger: 0.1,
+                ease: "power2.out",
+                delay: 0.8
+            });
+        });
+    </script>
 </body>
 </html>

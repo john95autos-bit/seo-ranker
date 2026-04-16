@@ -14,6 +14,19 @@ $statusBreakdown = $db->query("SELECT status, COUNT(*) as cnt FROM backlinks GRO
 
 include __DIR__ . '/includes/layout.php';
 ?>
+<!-- 3D Hero Section -->
+<div class="row mb-4 animate-on-load">
+    <div class="col-12">
+        <div class="card glass-card hero-3d-card p-0 overflow-hidden" style="min-height: 280px; position: relative; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(16, 185, 129, 0.05) 100%) !important;">
+            <div id="dashboard-3d-scene" style="position: absolute; top: 0; right: 0; width: 50%; height: 100%; pointer-events: none;"></div>
+            <div class="p-4 p-md-5 d-flex flex-column justify-content-center" style="width: 55%; min-height: 280px; position: relative; z-index: 10;">
+                <span class="badge bg-primary-soft text-primary mb-2 align-self-start px-3 py-2 rounded-pill fw-bold" style="font-size: 0.65rem; letter-spacing: 0.05em;">AI-POWERED SEO LAB</span>
+                <h1 class="display-5 fw-800 mb-2 ls-tight">Welcome to the <span class="text-primary">Next Generation</span> of SEO.</h1>
+                <p class="text-slate-500 mb-0" style="font-size: 0.95rem; max-width: 450px;">Monitor your backlinks and manage your outreach with immersive 3D diagnostic tools and high-fidelity analytics.</p>
+            </div>
+        </div>
+    </div>
+</div>
 
 <!-- Stats Row -->
 <div class="row g-2 g-md-3 mb-4">
