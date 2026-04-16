@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./mysql.exe -u root -e \"SHOW DATABASES;\")",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"SHOW TABLES;\")",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"DESCRIBE locations_states;\")",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"DESCRIBE listings;\")",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"DESCRIBE settings;\")",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"DESCRIBE dealers;\")",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"DESCRIBE leads;\")",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"DESCRIBE users;\")",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"SELECT COUNT\\(*\\) as users FROM users; SELECT COUNT\\(*\\) as dealers FROM dealers; SELECT COUNT\\(*\\) as listings FROM listings; SELECT COUNT\\(*\\) as brands FROM brands;\")",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"ALTER TABLE settings RENAME COLUMN \\\\`key\\\\` TO \\\\`name\\\\`;\")",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"ALTER TABLE settings CHANGE \\\\`key\\\\` \\\\`name\\\\` VARCHAR\\(100\\) NOT NULL;\")",
+      "Bash(php -l c:/xampp/htdocs/ranking/includes/layout.php)",
+      "Bash(php -l c:/xampp/htdocs/ranking/login.php)",
+      "Bash(php -l c:/xampp/htdocs/ranking/includes/functions.php)",
+      "Bash(php -l c:/xampp/htdocs/ranking/pages/users.php)",
+      "Bash(php -l c:/xampp/htdocs/ranking/pages/leads.php)",
+      "Bash(php -l c:/xampp/htdocs/ranking/index.php)",
+      "Bash(php -l c:/xampp/htdocs/ranking/router.php)",
+      "Bash(php -l c:/xampp/htdocs/ranking/pages/campaigns.php)",
+      "Bash(php -l c:/xampp/htdocs/ranking/pages/backlinks.php)",
+      "Bash(php -l c:/xampp/htdocs/ranking/pages/outreach.php)",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"SELECT COUNT\\(*\\) as campaigns FROM campaigns; SELECT COUNT\\(*\\) as backlinks FROM backlinks; SELECT COUNT\\(*\\) as outreach FROM outreach; SELECT COUNT\\(*\\) as api_keys FROM api_subscriptions;\")",
+      "Bash(./mysql.exe -u root seo_rankboost -e \"SELECT * FROM api_subscriptions\\\\G\")"
+    ]
+  }
+}
